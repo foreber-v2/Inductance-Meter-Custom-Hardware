@@ -20,6 +20,8 @@
 *.gbr
 *.drl
 *.pdf
+*.kicad_prl
+*.gbrjob
 fp-info-cache
 
 # Cache local de componentes (opcional, pero se genera solo)
