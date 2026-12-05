@@ -692,7 +692,7 @@
       {
         "filename": "Medidor_saturacion_inductores.kicad_sch",
         "name": "Medidor_saturacion_inductores",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "abe0b50e-088f-4cb1-ac83-2456512be567"
       }
     ],
     "used_designators": "",
@@ -701,7 +701,7 @@
   "sheets": [
     [
       "abe0b50e-088f-4cb1-ac83-2456512be567",
-      "Root"
+      "Medidor_saturacion_inductores"
     ]
   ],
   "text_variables": {},
