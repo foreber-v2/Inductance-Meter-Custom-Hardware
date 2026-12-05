@@ -537,7 +537,8 @@
       "version": 5
     },
     "net_colors": {
-      "+10V": "rgb(255, 109, 31)"
+      "+10V": "rgb(255, 109, 31)",
+      "+12V": "rgb(255, 109, 31)"
     },
     "netclass_assignments": null,
     "netclass_patterns": [
