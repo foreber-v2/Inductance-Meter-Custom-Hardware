@@ -20,6 +20,7 @@
 *.gbr
 *.drl
 *.pdf
+fp-info-cache
 
 # Cache local de componentes (opcional, pero se genera solo)
 fp-info-cache
