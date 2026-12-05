@@ -43,8 +43,8 @@ $$V(t) = L \frac{di}{dt}$$
 </a>
 
 ### 4. Schematic description
-<a href="images/instructions/schematicv2.png" target="_blank">
-  <img src="images/instructions/schematicv2.png" alt="Here is how i implemented my setup" width="1000px" />
+<a href="images/instructions/schematicv3.png" target="_blank">
+  <img src="images/instructions/schematicv3.png" alt="Here is how i implemented my setup" width="1000px" />
 </a>
 
 ---
