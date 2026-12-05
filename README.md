@@ -49,6 +49,6 @@ $$V(t) = L \frac{di}{dt}$$
 ## 📂 Repository Structure
 
 ```text
-├── images/           # Photos of CNC milling, assembled PCB, and oscilloscope waveforms (name swapped hehe)
+├── images/           # Photos of CNC milling, assembled PCB, and oscilloscope waveforms 
 ├── kicad/            # KiCad project files
 └── firmware/         # MCU code for reading
