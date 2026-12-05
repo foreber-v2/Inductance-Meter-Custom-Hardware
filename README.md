@@ -42,7 +42,7 @@ $$V(t) = L \frac{di}{dt}$$
   <img src="images/waves/wave_2.jpg" alt="Transient voltage and current waveform capture" width="300px" />
 </a>
 
-### 4. Schematic description
+### 4. Schematic description (you need to use the serial from the arduino to control discharge time, always start with very short t_on e.g. 5(us))
 <a href="images/instructions/schematicv3.png" target="_blank">
   <img src="images/instructions/schematicv3.png" alt="Here is how i implemented my setup" width="1000px" />
 </a>
